@@ -1,0 +1,23 @@
+[
+  {
+    "id": 123456,
+    "full_name": "JetBrains/kotlin",
+    "description": "The Kotlin Programming Language",
+    "stargazers_count": 48000,
+    "language": "Kotlin"
+  },
+  {
+    "id": 654321,
+    "full_name": "google/gson",
+    "description": "A Java serialization/deserialization library",
+    "stargazers_count": 22000,
+    "language": "Java"
+  },
+  {
+    "id": 111222,
+    "full_name": "square/retrofit",
+    "description": "A type-safe HTTP client for Android and Java",
+    "stargazers_count": 41000,
+    "language": "Java"
+  }
+]
